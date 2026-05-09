@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林李大战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 页面头部 -->
+    <header class="header">
+        <h1>林李大战</h1>
+        <p class="intro">十五载光阴，一条球网，划开了两个传奇的轨迹。网前轻羽翻转，场上灯光聚焦，每一次挥拍都是跨越语言的对话。他们是对手，在赛场上倾尽全力、寸土必争；他们亦是知己，在漫长的岁月里彼此成就、惺惺相惜。当最后一记球落地，胜负早已模糊，唯有这两道身影，在羽毛球的历史长河中，交织成最动人的光影。</p>
+    </header>
+
+    <!-- 总战绩统计区 -->
+    <section class="stats">
+        <h2>总战绩统计</h2>
+        <div class="stats-container">
+            <div class="stat-item stat-lin" data-wins="28">
+                <div class="card-bg lin-bg"></div>
+                <div class="stat-label">林丹胜场</div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill lin-fill"></div>
+                    </div>
+                    <div class="progress-shuttlecock">
+                        <div class="shuttlecock lin-shuttlecock"></div>
+                    </div>
+                </div>
+                <div class="stat-number"><span class="wins-count">28</span><span class="total-count">/40</span></div>
+            </div>
+            <div class="stat-item stat-lee" data-wins="12">
+                <div class="card-bg lee-bg"></div>
+                <div class="stat-label">李宗伟胜场</div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill lee-fill"></div>
+                    </div>
+                    <div class="progress-shuttlecock">
+                        <div class="shuttlecock lee-shuttlecock"></div>
+                    </div>
+                </div>
+                <div class="stat-number"><span class="wins-count">12</span><span class="total-count">/40</span></div>
+            </div>
+            <div class="stat-item stat-total" data-total="40">
+                <div class="card-bg total-bg"></div>
+                <div class="stat-label">总交手次数</div>
+                <div class="stat-number total-number">40</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 交手记录表格容器 -->
+    <section class="matches">
+        <h2>交手记录</h2>
+        <div class="table-container">
+            <table id="matches-table">
+                <thead>
+                    <tr>
+                        <th>时间</th>
+                        <th>赛事</th>
+                        <th>地点</th>
+                        <th>比分</th>
+                        <th>胜者</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- 表格数据将通过JavaScript动态生成 -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 底部说明区 -->
+    <footer class="footer">
+        <p>数据来源：羽毛球官方记录</p>
+        <p>最后更新时间：2023-12-31</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
